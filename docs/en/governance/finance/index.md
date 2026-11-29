@@ -56,8 +56,7 @@ The administration server hosts everything needed around Träwelling that is not
 - **Outline**: internal wiki
 - **Synapse and Element**: our Matrix chat. Feel free to drop by our
   space [#space:traewelling.org](https://matrix.to/#/%23space:traewelling.org)
-- **GoToSocial**: our future presence in the Fediverse. Not live yet, for now you can find us
-  at [@traewelling@chaos.social](https://chaos.social/@traewelling)
+- **GoToSocial**: our current presence in the Fediverse. You can find us at [@traewelling@traewelling.org](https://social.traewelling.org/@traewelling)
 
 Provider: netcup
 
