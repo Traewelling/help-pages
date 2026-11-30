@@ -55,8 +55,7 @@ Der Verwaltungsserver beherbergt alles, was rund um Träwelling gebraucht wird, 
 - **Outline**: internes Wiki
 - **Synapse und Element**: unser Matrix-Chat. Vorbeischauen kannst du in unserem
   Space [#space:traewelling.org](https://matrix.to/#/%23space:traewelling.org)
-- **GoToSocial**: unser künftiger Auftritt im Fediverse. Noch nicht live, aktuell findest du uns
-  unter [@traewelling@chaos.social](https://chaos.social/@traewelling)
+- **GoToSocial**: unser aktueller Auftritt im Fediverse. Du findest uns unter [@traewelling@traewelling.org](https://social.traewelling.org/@traewelling)
 
 Anbieter: netcup
 
