@@ -14,13 +14,13 @@ laufenden Kosten. Diese Unterstützung ist und bleibt freiwillig: Träwelling bl
 
 | Position                                                   | Anbieter | Kosten pro Monat |
 |------------------------------------------------------------|----------|-----------------:|
-| [Datenbank-Server (`kursbuch`)](#datenbank-kursbuch)       | netcup   |          37,29 € |
+| [Datenbank-Server (`kursbuch`)](#datenbank-kursbuch)       | netcup   |          37,28 € |
 | [Webserver (`maglev`)](#webserver-maglev)                  | netcup   |          13,89 € |
 | [Verwaltungsserver (`leitstelle`)](#verwaltung-leitstelle) | netcup   |          11,94 € |
-| [Monitoring-Server (`aufsicht`)](#monitoring-aufsicht)     | Hetzner  |           5,49 € |
+| [Monitoring-Server (`aufsicht`)](#monitoring-aufsicht)     | Hetzner  |           6,53 € |
 | [Backup-Speicher](#backups)                                | Hetzner  |           3,81 € |
 | [Domains](#domains) (anteilig)                             |          |           5,62 € |
-| **Gesamt**                                                 |          |      **78,04 €** |
+| **Gesamt**                                                 |          |      **79,07 €** |
 
 Alle Beträge sind Bruttobeträge, also inklusive Mehrwertsteuer.
 
@@ -34,7 +34,7 @@ Auf diesem Server läuft die Datenbank von Träwelling.
 
 Anbieter: netcup
 
-Kosten: 37,29 € pro Monat
+Kosten: 37,28 € pro Monat
 
 #### Webserver (`maglev`)
 
@@ -55,8 +55,7 @@ Der Verwaltungsserver beherbergt alles, was rund um Träwelling gebraucht wird, 
 - **Outline**: internes Wiki
 - **Synapse und Element**: unser Matrix-Chat. Vorbeischauen kannst du in unserem
   Space [#space:traewelling.org](https://matrix.to/#/%23space:traewelling.org)
-- **GoToSocial**: unser künftiger Auftritt im Fediverse. Noch nicht live, aktuell findest du uns
-  unter [@traewelling@chaos.social](https://chaos.social/@traewelling)
+- **GoToSocial**: unser aktueller Auftritt im Fediverse. Du findest uns unter [@traewelling@traewelling.org](https://social.traewelling.org/@traewelling)
 
 Anbieter: netcup
 
@@ -68,7 +67,7 @@ Auf unserem Monitoring-Server läuft unter anderem Grafana.
 
 Anbieter: Hetzner
 
-Kosten: 5,49 € pro Monat
+Kosten: 6,53 € pro Monat
 
 Ein öffentlich einsehbares Dashboard ist geplant.
 
@@ -88,4 +87,4 @@ Kosten: 3,81 € pro Monat
 | trwl.dev                             |         21,42 € |
 | traewelling.org                      |         18,00 € |
 | träwelling.org                       |         18,00 € |
-| **Gesamt**                           |      **67,42€** |
+| **Gesamt**                           |     **67,42 €** |
