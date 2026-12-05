@@ -67,6 +67,7 @@ function deSidebar() {
       items: [
         { text: "Projekte von Drittanbietern", link: "/community/list-of-third-party-apps" },
         { text: "Sticker", link: "/community/sticker/" },
+        { text: "Postkarten", link: "/community/postcards/" },
         { text: "Mitentwickeln", link: "/community/contribute/" },
       ],
     },
@@ -140,6 +141,7 @@ function enSidebar() {
       items: [
         { text: "Projects by third parties", link: "/en/community/list-of-third-party-apps" },
         { text: "Sticker", link: "/en/community/sticker/" },
+        { text: "Postcards", link: "/en/community/postcards/" },
         { text: "Contributing", link: "/en/community/contribute/" },
       ],
     },

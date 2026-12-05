@@ -22,3 +22,16 @@
   --vp-c-brand-2: #c72730;
   --vp-c-brand-3: #a01f27;
 }
+
+.postcards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+@media (max-width: 640px) {
+  .postcards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
