@@ -2,7 +2,7 @@ import { defineConfig } from "vitepress";
 
 const socialLinks = [
   { icon: "github", link: "https://github.com/traewelling/help-pages" },
-  { icon: "mastodon", link: "https://chaos.social/@traewelling" },
+  { icon: "mastodon", link: "https://social.traewelling.org/@traewelling" },
 ];
 
 const editLinkPattern =
