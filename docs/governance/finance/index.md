@@ -69,7 +69,7 @@ Anbieter: Hetzner
 
 Kosten: 6,53 € pro Monat
 
-Ein öffentlich einsehbares Dashboard ist geplant.
+Unser öffentlich einsehbares Grafana-Dashboard findest du [hier](https://aufsicht.infra.traewelling.org/public-dashboards/25058c642d9146b9bfbcbb562737bc2d).
 
 ### Backups
 
