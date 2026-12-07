@@ -70,7 +70,7 @@ Provider: Hetzner
 
 Costs: 6.53 € per month
 
-Our publicly accessible Grafana dashboard is available [here](https://aufsicht.infra.traewelling.org/public-dashboards/25058c642d9146b9bfbcbb562737bc2d).
+Our publicly accessible Grafana dashboard is available [here](https://aufsicht.infra.traewelling.org/public-dashboards/25058c642d9146b9bfbcbb562737bc2d) (IPv6 only).
 
 ### Backups
 
