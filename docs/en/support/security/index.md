@@ -7,7 +7,9 @@ title: "Security-related bugs"
 ---
 
 If you have found a security-related bug that could be exploited by others, please do not report it publicly.
-Instead, send an email to [security@traewelling.de](mailto:security@traewelling.de).
+Instead, send an email to [security@traewelling.de](mailto:security@traewelling.de), optionally encrypted with our [PGP key](https://traewelling.de/security.asc)   (`355E 606E EC02 3E36 FE18 BD15 64D8 80FA CBED 8D11`).
+
+Alternatively, you can also file a [structured vulnerability report on GitHub](https://github.com/Traewelling/traewelling/security/advisories/new).
 
 ### What this covers
 
