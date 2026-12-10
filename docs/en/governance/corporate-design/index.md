@@ -15,8 +15,7 @@ Colours matter, which is why we’ve chosen one that captures everything Träwel
 This isn’t just any old shade – it’s **THE** colour.
 It encompasses Träwelling's whole existence and ensures that we will never be forgotten.
 
-Träwelling Red <span style="color: #C72730">#C72730</span>
-<small>inspired by traffic red</small>
+Träwelling Red <span style="color: #C72730">#C72730</span> <small>inspired by traffic red</small>
 
 #### The Träwelling Logo
 
