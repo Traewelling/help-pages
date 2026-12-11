@@ -2,26 +2,24 @@
 title: "🖌️ Corporate Design"
 ---
 
-An dieser Stelle möchten wir unser einzigartiges und komplexes Corporate Design offenbaren.
-Wir wissen, dass die Gestaltung eines einprägsamen Markenauftritts eine Wissenschaft für sich ist.
-Deshalb haben wir alles daran gesetzt, ein Corporate Design zu entwickeln, das jeden Designer vor Neid erblassen lässt.
+At this point, we’d like to unveil our unique and highly complex corporate design.
+We know that crafting a memorable brand presence is a science in itself.
+That’s why we have done everything in our power to create a corporate design that frankly puts every other designer in their place.
 
-Also: Zurücklehnen, unser Logo bewundern und sich von unserer Farbe inspirieren lassen.
-Denn wir bei Träwelling wissen: Weniger ist mehr.
-Außer auf Reisen, denn da ist mehr natürlich immer besser.
+So, sit back, marvel at our logo, and be awed by our colour.
+Less is more at Träwelling – unless you’re actually travelling, in which case more is always better.
 
-#### Die Farbe von Träwelling
+#### The Colour of Träwelling
 
-Farben sind wichtig, und wir haben eine Farbe gewählt, die alles ausdrückt, wofür Träwelling steht.
-Diese Farbe ist nicht nur irgendein Farbton – sie ist **DIE** Farbe.
-Sie zieht sich durch unser gesamtes Erscheinungsbild und sorgt dafür, dass man uns nie vergisst.
+Colours matter, which is why we’ve chosen one that captures everything Träwelling stands for.
+This isn’t just any old shade – it’s **THE** colour.
+It encompasses Träwelling's whole existence and ensures that we will never be forgotten.
 
-Träwelling-Rot <span style="color: #C72730">#C72730</span>
-<small>angelehnt an Verkehrsrot</small>
+Träwelling Red <span style="color: #C72730">#C72730</span> <small>inspired by traffic red</small>
 
-#### Das Träwelling-Logo
+#### The Träwelling Logo
 
 | Image                                                                                            | Description                           |
 |--------------------------------------------------------------------------------------------------|---------------------------------------|
-| <img src="/governance/corporate-design/icon-vector-bg.svg" alt="Träwelling Icon Vector" style="max-height: 150px;"/>          | Logo (vector) mit rotem Hintergrund   |
-| <img src="/governance/corporate-design/icon-vector-transparent.svg" alt="Träwelling Icon Vector" style="max-height: 150px;"/> | Weißes Logo (vector) ohne Hintergrund |
+| <img src="/governance/corporate-design/icon-vector-bg.svg" alt="Träwelling Icon Vector" style="max-height: 150px;"/>          | Logo (vector) on a red background  |
+| <img src="/governance/corporate-design/icon-vector-transparent.svg" alt="Träwelling Icon Vector" style="max-height: 150px;"/> | White logo (vector) without a background |

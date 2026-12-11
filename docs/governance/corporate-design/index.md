@@ -16,8 +16,7 @@ Farben sind wichtig, und wir haben eine Farbe gewählt, die alles ausdrückt, wo
 Diese Farbe ist nicht nur irgendein Farbton – sie ist **DIE** Farbe.
 Sie zieht sich durch unser gesamtes Erscheinungsbild und sorgt dafür, dass man uns nie vergisst.
 
-Träwelling-Rot <span style="color: #C72730">#C72730</span>
-<small>angelehnt an Verkehrsrot</small>
+Träwelling-Rot <span style="color: #C72730">#C72730</span> <small>angelehnt an Verkehrsrot</small>
 
 #### Das Träwelling-Logo
 
