@@ -17,4 +17,3 @@ Wir freuen uns über jeden Beitrag, egal wie klein oder groß.
 An Träwelling arbeiten seit 2013 viele Menschen mit, mal mit kleinen Bugfixes, mal mit großen Features.
 Die Liste der Beitragenden findest du auf
 [GitHub](https://github.com/Traewelling/traewelling/graphs/contributors).
-Wer uns bei der Alpha-Version unterstützt hat, steht in der [humans.txt](https://traewelling.de/humans.txt).
