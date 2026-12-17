@@ -8,7 +8,9 @@ title: "Sicherheitsrelevante Fehler"
 
 Wenn du einen sicherheitsrelevanten Fehler gefunden hast, welcher von anderen ausgenutzt werden könnte, melde ihn bitte
 nicht öffentlich.
-Stattdessen sende eine E-Mail an [security@traewelling.de](mailto:security@traewelling.de).
+Stattdessen sende eine E-Mail an [security@traewelling.de](mailto:security@traewelling.de), optional verschlüsselt mit unserem [PGP Schlüssel](https://traewelling.de/security.asc).
+
+Alternativ kannst du auch eine [strukturierte Meldung auf GitHub](https://github.com/Traewelling/traewelling/security/advisories/new) abschicken.
 
 ### Worum es geht
 
