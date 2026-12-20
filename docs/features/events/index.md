@@ -17,6 +17,7 @@ Diese sind nicht 100%ig bindend.
 Das Träwelling Team behält sich vor im eigenen Ermessen zu entscheiden, ob Veranstaltungen
 angenommen oder abgelehnt werden.
 Es gibt aber ein paar Pro- und Contra-Kriterien, welche die Entscheidung beeinflussen.
+Veranstaltungen, die erst ab 18 Jahren zugänglich sind, werden immer abgelehnt.
 
 #### Pro-Kriterien
 

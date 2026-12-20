@@ -12,6 +12,7 @@ Since we can't and don't want to accept every festival, demonstration, fair or w
 These are not 100% binding.
 The Träwelling Team reserves the right to use their own discretion to decide whether to accept or reject events.
 However, there are a few pro and con criteria that influence the decision.
+Events restricted to people aged 18 and over are always rejected.
 
 #### Pro-Criteria
 
