@@ -75,7 +75,7 @@ function deSidebar() {
     {
       text: "💼 Organisation",
       link: "/governance/",
-
+      collapsed: false,
       items: [
         { text: "Corporate Design", link: "/governance/corporate-design/" },
         { text: "Kosten & Infrastruktur", link: "/governance/finance/" },
