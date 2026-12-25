@@ -27,6 +27,7 @@ Träwelling.
 |--------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------|--------|--------------------------------------------------------------------------------------------------------------|
 | Träwelldroid | Android  | [https://traewelldroid.de/](https://traewelldroid.de/) / [Google Play Store](https://play.google.com/store/apps/details?id=de.hbch.traewelling) | public | Träwelldroid is an Android app that allows you to check in and interact with Träwelling natively on Android. |
 | Träwelcross | Android  | [https://traewelcross.de/](https://traewelcross.de/) / [Google Play Store](https://play.google.com/store/apps/details?id=de.traewelcross) / [GitHub](https://github.com/Traewelcross/Traewelcross) | public | Träwelcross is an App written in Flutter to interact with and use Träwelling. Currently, only Android is officially supported. |
+| Gleisbuch | Android | [https://gleisbuch.de/en/](https://gleisbuch.de/en/) / [GitHub](https://github.com/axon05/gleisbuch-app) | closed test | Gleisbuch is an Android app for Träwelling with an autopilot: it recognises which train, bus or ferry you are on, checks you in and notices where you get off. Until it is released on Google Play, you can sign up for the test on the website. |
 
 ### Scripts, Exporters and other tools
 
