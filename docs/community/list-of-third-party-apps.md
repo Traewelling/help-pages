@@ -27,6 +27,7 @@ Träwelling darstellen.
 |--------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------|
 | Träwelldroid | Android   | [https://traewelldroid.de/](https://traewelldroid.de/) / [Google Play Store](https://play.google.com/store/apps/details?id=de.hbch.traewelling) | öffentlich | Träwelldroid ist eine Android-App, welche das Einchecken und Interagieren mit Träwelling nativ unter Android ermöglicht. |
 | Träwelcross | Android  | [https://traewelcross.de/](https://traewelcross.de/) / [Google Play Store](https://play.google.com/store/apps/details?id=de.traewelcross) / [GitHub](https://github.com/Traewelcross/Traewelcross) | öffentlich | Träwelcross ist eine Flutter-App, die das Interagieren & Benutzen von Träwelling in einer App ermöglicht. Akutell wird nur Android unterstützt. |
+| Gleisbuch | Android | [https://gleisbuch.de/](https://gleisbuch.de/) / [GitHub](https://github.com/axon05/gleisbuch-app) | geschlossener Test | Gleisbuch ist eine Android-App für Träwelling mit Autopilot: Sie erkennt, mit welchem Bus, welcher Bahn oder welcher Fähre du fährst, checkt dich ein und merkt, wo du aussteigst. Bis zur Veröffentlichung im Play Store kannst du dich auf der Website für den Test eintragen. |
 
 ### Skripte, Exporter und andere Tools
 
